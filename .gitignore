@@ -1,0 +1,9 @@
+.DS_Store
+.venv
+
+# Pytest files
+*.pytest
+.pytest_cache
+
+# Pycache dir
+pycache/
